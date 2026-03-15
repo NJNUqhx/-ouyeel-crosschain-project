@@ -1,0 +1,78 @@
+# 共性属性
+name: "cita"
+type: "SQLCITA"
+url: "http://172.23.166.117:1337"
+
+# CITA 链特性属性
+properties:
+  map:
+    carbon_tag: # 未包装版本
+      tableName: "carbon_tag"
+      dataInfo: # 列举 BUSINIESS_DATA 中全部属性
+        - "ACCOUNTING_DATE_START"
+        - "DECLARATION_UNITY"
+        - "REPORT_STUBS_BLOCKTIME"
+        - "ATTACHMENT_UID"
+        - "CERTIFICATION_AUTHORITY"
+        - "DATA_STUBS_TXHASH_PJ"
+        - "DATA_REVIEWER"
+        - "COMPANY_NAME"
+        - "TAG_HOLDER"
+        - "CREATE_USER_UID"
+        - "PRODUCTION_TYPE"
+        - "DATA_STUBS_TXHASH"
+        - "CERTIFICATION_LOGO_UID"
+        - "REMARK"
+        - "DELETE_TOKEN"
+        - "REPORT_STUBS_TXHASH"
+        - "TYPE"
+        - "PRODUCT_NAME"
+        - "COVER_UID"
+        - "UID"
+        - "QR_CODE_ATTACHMENT_ID"
+        - "IS_DELETED"
+        - "TENANT_UID"
+        - "VERSION_NO"
+        - "SYSTEM_BOUNDARY"
+        - "EXT_ID"
+        - "DELETE_USER_UID"
+        - "PRODUCTION_PROCESS"
+        - "RELEASE_DATE"
+        - "CERTIFICATION_NUMBER"
+        - "DATA_OPERATOR"
+        - "UPDATE_TIME"
+        - "TAG_NO"
+        - "UPDATE_USER_UID"
+        - "PRODUCTION_PLACE"
+        - "GWP100"
+        - "GWP100_UNIT"
+        - "CONSULT_UNIT"
+        - "ACCOUNTING_DATE_END"
+        - "DATA_SOURCE"
+        - "EFFECTIVE_DATE"
+        - "ID"
+        - "CREATE_TIME"
+        - "TAG_STATUS"
+
+    carbon_tag_wrapped: # 包装版本
+      tableName: "carbon_tag_wrapped"
+      dataInfo: # BUSINIESS_DATA 作为整体存储
+        - "BUSINESS_DATA"
+
+    steel_carbon:
+      tableName: "steel_carbon"
+      dataInfo:
+        - "PRODUCTION_BATCH"
+        - "STEEL_TYPE"
+
+    steel_carbon_wrapped:
+      tableName: "steel_carbon_wrapped"
+      dataInfo:
+        - "BUSINESS_DATA"
+
+  sqlcita:
+    host: "172.23.166.117"
+    port: "32100"
+    database: "dasfaa"
+    user: "remote"
+    password: "520@111zz"

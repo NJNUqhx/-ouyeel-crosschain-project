@@ -1,0 +1,7 @@
+2025-10-21 18:12:13.196 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 启动 TaskManager
+2025-10-21 18:12:13.196 [main] INFO  c.o.b.c.e.a.t.service.TaskRegistrar - 从数据库加载任务数据
+2025-10-21 18:12:13.256 [main] INFO  c.o.b.c.e.a.t.service.ReceiptManager - 从数据库加载回执数据
+2025-10-21 18:12:14.251 [main] INFO  c.o.b.c.e.a.t.s.SubscriptionManager - 从数据库加载订阅数据
+2025-10-21 18:12:14.539 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 开始检查没有回执的任务
+2025-10-21 18:12:14.540 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 检查完成，添加了0个创建存证重试任务和0个同步存证重试任务
+2025-10-21 18:12:14.540 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - TaskManager 初始化完成

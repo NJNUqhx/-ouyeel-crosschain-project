@@ -1,0 +1,14 @@
+2025-10-21 18:12:12.624 [main] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 设置最大重试时间: 48 小时
+2025-10-21 18:12:12.624 [main] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 设置基础重试间隔: 20 秒
+2025-10-21 18:12:12.625 [main] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 设置最大重试间隔: 1800 秒
+2025-10-21 18:12:12.625 [main] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 开始从数据库恢复重试队列...
+2025-10-21 18:12:13.185 [main] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 从数据库恢复了 0 个任务
+2025-10-21 18:12:13.185 [main] INFO  c.o.b.c.e.a.r.BlockchainRetryService - shardCount: 8
+2025-10-21 18:12:13.186 [RetryTask-2] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 启动线程处理分片队列: LAPTOP-GIH06R83|172.25.233.124|8099_retryQueue:1
+2025-10-21 18:12:13.186 [RetryTask-1] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 启动线程处理分片队列: LAPTOP-GIH06R83|172.25.233.124|8099_retryQueue:0
+2025-10-21 18:12:13.188 [RetryTask-8] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 启动线程处理分片队列: LAPTOP-GIH06R83|172.25.233.124|8099_retryQueue:7
+2025-10-21 18:12:13.188 [RetryTask-7] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 启动线程处理分片队列: LAPTOP-GIH06R83|172.25.233.124|8099_retryQueue:6
+2025-10-21 18:12:13.190 [RetryTask-4] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 启动线程处理分片队列: LAPTOP-GIH06R83|172.25.233.124|8099_retryQueue:3
+2025-10-21 18:12:13.190 [RetryTask-6] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 启动线程处理分片队列: LAPTOP-GIH06R83|172.25.233.124|8099_retryQueue:5
+2025-10-21 18:12:13.190 [RetryTask-5] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 启动线程处理分片队列: LAPTOP-GIH06R83|172.25.233.124|8099_retryQueue:4
+2025-10-21 18:12:13.190 [RetryTask-3] INFO  c.o.b.c.e.a.r.BlockchainRetryService - [重试队列] 启动线程处理分片队列: LAPTOP-GIH06R83|172.25.233.124|8099_retryQueue:2

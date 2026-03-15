@@ -1,0 +1,14 @@
+2025-10-21 18:12:04.057 [main] INFO  c.o.b.c.e.CrossChainEvidenceApplication - Starting CrossChainEvidenceApplication using Java 1.8.0_77 on LAPTOP-GIH06R83 with PID 11284 (D:\GitHub\OuyeCrossChain\ouyeel-crosschain-application\cross-evidence\target\classes started by QHX in D:\GitHub\OuyeCrossChain\ouyeel-crosschain-application)
+2025-10-21 18:12:04.063 [main] INFO  c.o.b.c.e.CrossChainEvidenceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-10-21 18:12:06.652 [main] WARN  o.m.s.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.ouyeel.bcp.cross.evidence]' package. Please check your configuration.
+2025-10-21 18:12:07.743 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8099"]
+2025-10-21 18:12:07.744 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-21 18:12:07.744 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.62]
+2025-10-21 18:12:08.146 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-21 18:12:10.742 [main] INFO  c.o.b.c.e.a.c.CrossChainApplicationConfig - applicationID: LAPTOP-GIH06R83172.25.233.1248099_
+2025-10-21 18:12:14.683 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-21 18:12:15.733 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8099"]
+2025-10-21 18:12:15.765 [main] INFO  c.o.b.c.e.CrossChainEvidenceApplication - Started CrossChainEvidenceApplication in 12.33 seconds (JVM running for 14.588)
+2025-10-21 18:14:39.102 [http-nio-8099-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-21 18:14:42.475 [http-nio-8099-exec-1] INFO  c.o.b.c.e.a.s.CrossChainQueryService - [应用Service] 查询存证 txId=greenscs_-8117647345238823181, path=test.cita.BaoWu_Evidence
+2025-10-21 18:14:43.398 [http-nio-8099-exec-1] INFO  c.o.b.c.e.a.c.CrossChainCallController - [CrossChainCallController] queryEvidence 响应结果：CallResponse(result=[{"systemId":"system1760022519385","businessData":{"PRODUCTION_BATCH":"SB20240903001","STEEL_TYPE":"HRB400E螺纹钢"},"requestSn":"request1760022519385","businessFlowId":"CISA-EPD-AYGT-202400570","blockNumber":"2425818","businessId":"CISA-EPD-AYGT-202400570","blockTime":"1760022533854","businessType":"steel_carbon","txHash":"0xb18cca0c7c9ca0626699261adcf8142ff40c08199ce09bc1ae9004a54fe8cdf6"}], code=200, message=success, path=test.cita.BaoWu_Evidence, method=sqlcita_query_evidence, args=[system1760022519385, request1760022519385, steel_carbon])

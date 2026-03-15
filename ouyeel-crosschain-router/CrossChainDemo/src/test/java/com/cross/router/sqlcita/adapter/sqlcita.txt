@@ -1,0 +1,19 @@
+create table carbon_tag_wrapped(
+  REC_ID int,
+  SYSTEM_ID varchar(255),
+  REQUEST_SN varchar(255),
+  INVOKE_TIME datetime,
+  BUSINESS_ID varchar(255),
+  CALLBACK_URL varchar(255),
+  KEY_ID varchar(255),
+  ACCOUNT_ID varchar(255),
+  TX_HASH varchar(255) PRIMARY KEY,
+  ON_CHAIN int,
+  CONTRACT_ADDRESS varchar(255),
+  BLOCK_HEIGHT varchar(255),
+  BLOCK_TIME varchar(255),
+  REC_CREATE_TIME datetime,
+  REC_UPDATE_TIME datetime,
+
+  BUSINESS_DATA json
+);

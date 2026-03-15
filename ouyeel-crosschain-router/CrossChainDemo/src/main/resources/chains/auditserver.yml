@@ -1,0 +1,9 @@
+# 共性属性
+name: "auditserver"
+type: "CHAINMAKER"
+url: "http://172.23.166.115:8088/audit-server"
+
+# audit-server 特性属性
+properties:
+  chain_id: "ZW_C845899_001"
+  audit_server_url: "http://172.23.166.115:8088/audit-server"

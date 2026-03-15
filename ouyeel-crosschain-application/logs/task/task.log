@@ -1,0 +1,366 @@
+2026-01-29 15:27:18.881 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 启动 TaskManager
+2026-01-29 15:27:18.881 [main] INFO  c.o.b.c.e.a.t.service.TaskRegistrar - 从数据库加载任务数据
+2026-01-29 15:27:19.186 [main] INFO  c.o.b.c.e.a.t.service.ReceiptManager - 从数据库加载回执数据
+2026-01-29 15:27:19.261 [main] INFO  c.o.b.c.e.a.t.s.SubscriptionManager - 从数据库加载订阅数据
+2026-01-29 15:27:19.325 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 开始检查没有回执的任务
+2026-01-29 15:27:19.327 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 检查完成，添加了0个创建存证重试任务和0个同步存证重试任务
+2026-01-29 15:27:19.327 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - TaskManager 初始化完成
+2026-01-29 15:28:10.646 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:28:12.706 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:28:22.712 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:28:24.753 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:28:34.760 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:28:36.815 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:28:46.819 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:28:48.871 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:28:58.872 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:29:00.909 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:29:10.917 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:29:12.963 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:29:22.969 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:29:24.993 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:29:35.003 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:29:37.047 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:29:47.054 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:29:49.096 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:29:59.102 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:30:01.149 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:30:11.166 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:30:13.220 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:30:28.240 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 启动 TaskManager
+2026-01-29 15:30:28.241 [main] INFO  c.o.b.c.e.a.t.service.TaskRegistrar - 从数据库加载任务数据
+2026-01-29 15:30:28.482 [main] INFO  c.o.b.c.e.a.t.service.ReceiptManager - 从数据库加载回执数据
+2026-01-29 15:30:28.565 [main] INFO  c.o.b.c.e.a.t.s.SubscriptionManager - 从数据库加载订阅数据
+2026-01-29 15:30:28.623 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 开始检查没有回执的任务
+2026-01-29 15:30:28.624 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 检查完成，添加了0个创建存证重试任务和0个同步存证重试任务
+2026-01-29 15:30:28.624 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - TaskManager 初始化完成
+2026-01-29 15:30:29.719 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:30:31.899 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:30:41.909 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:30:43.946 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:30:53.957 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:30:56.005 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:31:06.007 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:31:08.047 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:31:18.054 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:31:20.090 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:31:30.102 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:31:32.163 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:31:53.690 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 启动 TaskManager
+2026-01-29 15:31:53.690 [main] INFO  c.o.b.c.e.a.t.service.TaskRegistrar - 从数据库加载任务数据
+2026-01-29 15:31:53.863 [main] INFO  c.o.b.c.e.a.t.service.ReceiptManager - 从数据库加载回执数据
+2026-01-29 15:31:53.936 [main] INFO  c.o.b.c.e.a.t.s.SubscriptionManager - 从数据库加载订阅数据
+2026-01-29 15:31:53.996 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 开始检查没有回执的任务
+2026-01-29 15:31:53.997 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 检查完成，添加了0个创建存证重试任务和0个同步存证重试任务
+2026-01-29 15:31:53.997 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - TaskManager 初始化完成
+2026-01-29 15:31:54.979 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:31:57.147 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:32:07.152 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:32:09.203 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:32:19.213 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:32:21.257 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:32:31.259 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:32:33.292 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:32:43.304 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:32:45.357 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:32:55.367 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:32:57.409 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:33:07.414 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:33:09.453 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:33:19.467 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:33:21.522 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:34:30.998 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 启动 TaskManager
+2026-01-29 15:34:30.998 [main] INFO  c.o.b.c.e.a.t.service.TaskRegistrar - 从数据库加载任务数据
+2026-01-29 15:34:31.164 [main] INFO  c.o.b.c.e.a.t.service.ReceiptManager - 从数据库加载回执数据
+2026-01-29 15:34:31.237 [main] INFO  c.o.b.c.e.a.t.s.SubscriptionManager - 从数据库加载订阅数据
+2026-01-29 15:34:31.288 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 开始检查没有回执的任务
+2026-01-29 15:34:31.289 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 检查完成，添加了0个创建存证重试任务和0个同步存证重试任务
+2026-01-29 15:34:31.289 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - TaskManager 初始化完成
+2026-01-29 15:34:32.220 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:34:34.356 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:34:44.372 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:34:46.430 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:34:56.440 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:34:58.479 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:35:08.493 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:35:10.537 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:35:20.546 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:35:22.588 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:35:32.602 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:35:34.643 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:35:44.658 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:35:46.717 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:35:56.734 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:35:58.767 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:36:08.773 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:36:10.832 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:36:20.846 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:36:22.871 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:36:32.886 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:36:34.943 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:36:44.958 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:36:47.007 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:36:57.012 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:36:59.042 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:37:09.047 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:37:11.101 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:37:21.113 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:37:23.161 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:37:33.174 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:37:35.216 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:37:45.224 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:37:47.276 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:37:57.278 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:37:59.320 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:38:09.330 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:38:11.370 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:38:21.375 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:38:23.421 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:38:33.438 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:38:35.467 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:38:45.481 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:38:47.516 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:38:57.528 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:38:59.570 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:39:09.574 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:39:11.618 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:39:21.634 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:39:23.675 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:39:33.679 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:39:35.732 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:39:45.739 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:39:47.782 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:39:57.785 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:40:11.243 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 启动 TaskManager
+2026-01-29 15:40:11.243 [main] INFO  c.o.b.c.e.a.t.service.TaskRegistrar - 从数据库加载任务数据
+2026-01-29 15:40:11.419 [main] INFO  c.o.b.c.e.a.t.service.ReceiptManager - 从数据库加载回执数据
+2026-01-29 15:40:11.484 [main] INFO  c.o.b.c.e.a.t.s.SubscriptionManager - 从数据库加载订阅数据
+2026-01-29 15:40:11.533 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 开始检查没有回执的任务
+2026-01-29 15:40:11.534 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 检查完成，添加了0个创建存证重试任务和0个同步存证重试任务
+2026-01-29 15:40:11.534 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - TaskManager 初始化完成
+2026-01-29 15:40:12.486 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:40:14.669 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:40:24.684 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:40:26.736 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:40:36.747 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:40:38.785 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:40:48.788 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:40:50.838 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:41:00.839 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:41:02.882 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:41:12.891 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:41:14.932 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:41:24.941 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:41:26.982 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:41:36.990 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:41:39.031 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:41:59.179 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 启动 TaskManager
+2026-01-29 15:41:59.179 [main] INFO  c.o.b.c.e.a.t.service.TaskRegistrar - 从数据库加载任务数据
+2026-01-29 15:41:59.452 [main] INFO  c.o.b.c.e.a.t.service.ReceiptManager - 从数据库加载回执数据
+2026-01-29 15:41:59.759 [main] INFO  c.o.b.c.e.a.t.s.SubscriptionManager - 从数据库加载订阅数据
+2026-01-29 15:41:59.990 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 开始检查没有回执的任务
+2026-01-29 15:41:59.994 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 检查完成，添加了0个创建存证重试任务和0个同步存证重试任务
+2026-01-29 15:41:59.994 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - TaskManager 初始化完成
+2026-01-29 15:42:01.347 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:42:03.535 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:42:13.540 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:42:15.579 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:42:25.582 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:42:27.618 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:42:37.628 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:42:39.670 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:42:49.689 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:42:51.734 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:43:01.742 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:43:03.785 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:47:45.302 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 启动 TaskManager
+2026-01-29 15:47:45.302 [main] INFO  c.o.b.c.e.a.t.service.TaskRegistrar - 从数据库加载任务数据
+2026-01-29 15:47:45.516 [main] INFO  c.o.b.c.e.a.t.service.ReceiptManager - 从数据库加载回执数据
+2026-01-29 15:47:45.582 [main] INFO  c.o.b.c.e.a.t.s.SubscriptionManager - 从数据库加载订阅数据
+2026-01-29 15:47:45.634 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 开始检查没有回执的任务
+2026-01-29 15:47:45.635 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 检查完成，添加了0个创建存证重试任务和0个同步存证重试任务
+2026-01-29 15:47:45.635 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - TaskManager 初始化完成
+2026-01-29 15:47:46.674 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:47:48.834 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:47:58.849 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:48:00.896 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:48:10.903 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:48:12.262 [http-nio-8099-exec-1] INFO  c.o.b.c.e.a.t.s.SubscriptionManager - 注册订阅通知任务: path=crosschain.cita.BaoWu_Evidence.steel_carbon,callbackUrl=http://127.0.0.1:8097/callback/response
+2026-01-29 15:48:12.435 [http-nio-8099-exec-1] INFO  c.o.b.c.e.a.t.s.SubscriptionManager - 注册订阅通知任务: path=crosschain.cita.BaoWu_Evidence.steel_carbon,callbackUrl=http://127.0.0.1:8097/callback/response，asyncCallRequest=AsyncCallRequest(id=22, callBackUrl=http://127.0.0.1:8097/callback/response, callRequest=CallRequest(path=crosschain.cita.BaoWu_Evidence.steel_carbon, method=subscribe, args=[2026-01-29 15:48:11, 2026-10-10 18:05:39, 300, steel_carbon, 0], nonce=5836646364526453351, sender=greenscs, sign=MEYCIQDT59vDybIh8xOmU9lo8XPuokn/7EmRUmWsmxPjiwwp9AIhAOEKUPXrn0BpiNYUHGel3wfLL46DvwAWAxRnd5fMR8Kn))
+2026-01-29 15:48:12.946 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:48:25.008 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:48:27.035 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:48:39.095 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:48:41.144 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:48:53.202 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:48:55.257 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:49:07.320 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:49:09.370 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:49:09.370 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:49:11.413 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:49:23.463 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:49:25.501 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:49:25.502 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:49:27.542 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:49:39.614 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:49:41.664 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:49:41.664 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:49:43.712 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:49:55.758 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:49:57.818 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:49:57.819 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:49:59.869 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:49:59.870 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:50:01.933 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:50:01.934 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:50:03.960 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:50:16.003 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:50:18.040 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:50:18.040 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:50:20.087 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:50:20.088 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:50:22.114 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:50:22.114 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:50:24.168 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:50:42.490 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 启动 TaskManager
+2026-01-29 15:50:42.491 [main] INFO  c.o.b.c.e.a.t.service.TaskRegistrar - 从数据库加载任务数据
+2026-01-29 15:50:42.723 [main] INFO  c.o.b.c.e.a.t.service.ReceiptManager - 从数据库加载回执数据
+2026-01-29 15:50:42.787 [main] INFO  c.o.b.c.e.a.t.s.SubscriptionManager - 从数据库加载订阅数据
+2026-01-29 15:50:42.940 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 开始检查没有回执的任务
+2026-01-29 15:50:42.941 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - 检查完成，添加了0个创建存证重试任务和0个同步存证重试任务
+2026-01-29 15:50:42.941 [main] INFO  c.o.b.c.e.a.task.service.TaskManager - TaskManager 初始化完成
+2026-01-29 15:50:44.213 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:50:46.368 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:50:46.368 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:50:48.400 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:50:48.400 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:50:50.444 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:50:50.445 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:50:52.482 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:51:04.553 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:51:06.603 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:51:06.604 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:51:08.641 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:51:08.641 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:51:10.695 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:51:10.695 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:51:12.724 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:51:24.778 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:51:26.835 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:51:26.836 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:51:28.870 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:51:28.870 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:51:30.894 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:51:30.894 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:51:32.947 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:51:45.010 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:51:47.058 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:51:47.058 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:51:49.100 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:51:49.101 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:51:51.159 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:51:51.159 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:51:53.195 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:52:05.239 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:52:07.272 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:52:07.273 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:52:09.322 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:52:09.322 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:52:11.363 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:52:11.363 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:52:13.399 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:52:25.449 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:52:27.498 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:52:27.498 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:52:29.528 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:52:29.528 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:52:31.579 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:52:31.579 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:52:33.614 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:52:45.678 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:52:47.696 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:52:47.697 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:52:49.724 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:52:49.724 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:52:51.771 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:52:51.772 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:52:53.818 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:53:05.884 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:53:07.935 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:53:07.935 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:53:09.973 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:53:09.973 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:53:12.016 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:53:12.016 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:53:14.084 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:53:26.139 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:53:28.189 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:53:28.190 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:53:30.217 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:53:30.218 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:53:32.246 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:53:32.246 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:53:34.290 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:53:46.352 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:53:48.394 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:53:48.394 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:53:50.434 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:53:50.434 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:53:52.469 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:53:52.469 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:53:54.521 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:54:06.548 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:54:08.576 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:54:08.576 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:54:10.616 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:54:10.617 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:54:12.671 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:54:12.674 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:54:14.715 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:54:26.767 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:54:28.817 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:54:28.817 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:54:30.857 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:54:30.858 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:54:32.882 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:54:32.882 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:54:34.917 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:54:46.964 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:54:49.014 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:54:49.014 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:54:51.054 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:54:51.054 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:54:53.108 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:54:53.108 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:54:55.165 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:55:07.225 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:55:09.280 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:55:09.280 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:55:11.334 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:55:11.334 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:55:13.376 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:55:13.376 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:55:15.434 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:55:27.480 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:55:29.530 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:55:29.530 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:55:31.572 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:55:31.572 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:55:33.625 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:55:33.625 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:55:35.666 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:55:47.701 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:55:49.757 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:55:49.758 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:55:51.789 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:55:51.789 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:55:53.835 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:55:53.835 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM
+2026-01-29 15:55:55.878 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM, error=Transaction receipt delivery failure
+2026-01-29 15:56:07.916 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI
+2026-01-29 15:56:09.976 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-acq8m7Az5eRLjMLqQM1LGGKO6vLzPIVBK6CNMJA8NoI, error=Transaction receipt delivery failure
+2026-01-29 15:56:09.976 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps
+2026-01-29 15:56:12.012 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-eZzXe9lho9UZfMouyMiiNQ21dry-9GegVIcakhjQLps, error=Transaction receipt delivery failure
+2026-01-29 15:56:12.012 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU
+2026-01-29 15:56:14.053 [scheduling-1] ERROR c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务回执发送失败: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-YjzddAqLMsG8GizppV3_1gLkQuLJvgGRBkkiQEACoTU, error=Transaction receipt delivery failure
+2026-01-29 15:56:14.053 [scheduling-1] INFO  c.o.b.c.e.a.t.service.ResultSender - 多链同步存证任务子交易全部处理完毕: taskId=LAPTOP-GIH06R83|172.25.233.124|8099_task-IB_ojkA218m0Qjb73FiScKNYRkh3A6YmV7NEEqodGaM

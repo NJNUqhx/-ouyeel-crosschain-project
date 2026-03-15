@@ -1,0 +1,38 @@
+2025-09-10 15:06:44.518 [main] INFO  c.o.b.c.r.CrossChainRouterApplication - Starting CrossChainRouterApplication using Java 1.8.0_77 on LAPTOP-GIH06R83 with PID 25108 (D:\GitHub\OuyeCrossChain\ouyeel-crosschain-router\CrossChainDemo\target\classes started by QHX in D:\GitHub\OuyeCrossChain\ouyeel-crosschain-router)
+2025-09-10 15:06:44.517 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.3.Final
+2025-09-10 15:06:44.520 [main] INFO  c.o.b.c.r.CrossChainRouterApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-10 15:06:45.540 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2025-09-10 15:06:45.543 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-09-10 15:06:45.578 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+2025-09-10 15:06:46.223 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8098 (http)
+2025-09-10 15:06:46.234 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8098"]
+2025-09-10 15:06:46.235 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-10 15:06:46.235 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.62]
+2025-09-10 15:06:46.488 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-10 15:06:46.489 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1903 ms
+2025-09-10 15:06:47.187 [main] INFO  c.o.b.c.router.config.RouterConfig - ========== 路由层配置信息 ==========
+2025-09-10 15:06:47.187 [main] INFO  c.o.b.c.router.config.RouterConfig - [RouterConfig] 签名验证: false
+2025-09-10 15:06:47.188 [main] INFO  c.o.b.c.router.config.RouterConfig - [RouterConfig] 一级账户访问权限验证: true
+2025-09-10 15:06:47.188 [main] INFO  c.o.b.c.router.config.RouterConfig - [RouterConfig] 二级账户执行权限验证: true
+2025-09-10 15:06:47.188 [main] INFO  c.o.b.c.router.config.RouterConfig - [RouterConfig] 路由层模拟测试: false
+2025-09-10 15:06:47.188 [main] INFO  c.o.b.c.router.config.RouterConfig - [RouterConfig] sendTransaction 超时时间: 15 秒
+2025-09-10 15:06:47.188 [main] INFO  c.o.b.c.router.config.RouterConfig - [RouterConfig] call 超时时间: 10 秒
+2025-09-10 15:06:47.188 [main] INFO  c.o.b.c.router.config.RouterConfig - ========================================
+2025-09-10 15:06:47.220 [main] INFO  c.o.b.c.router.router.RouterManager - [RouterManager] 初始化开始
+2025-09-10 15:06:47.220 [main] INFO  c.o.b.c.router.router.ChainManager - 正在从 chains/*.yml 路径加载所有链的配置文件...
+2025-09-10 15:06:47.220 [main] INFO  c.o.b.c.router.router.ChainManager - 正在从 chains/*.yml 路径加载所有链的配置文件...
+2025-09-10 15:06:47.268 [main] INFO  c.o.bcp.cross.router.router.Chain - 加载链 auditserver 成功!
+配置参数: Chain(name=auditserver, type=CHAINMAKER, url=http://172.23.166.116:8088/audit-server, properties={chain_id=ZW_C845899_001, audit_server_url=http://172.23.166.116:8088/audit-server})
+2025-09-10 15:06:47.268 [main] INFO  c.o.b.c.router.router.ChainManager - 正在加载 chainName: auditserver.yml 配置文件: auditserver.yml...
+2025-09-10 15:06:47.274 [main] INFO  c.o.bcp.cross.router.router.Chain - 加载链 cita 成功!
+配置参数: Chain(name=cita, type=SQLCITA, url=http://172.23.166.117:1337, properties={map={carbon_tag={tableName=carbon_tag, dataInfo=[ACCOUNTING_DATE_START, DECLARATION_UNITY, REPORT_STUBS_BLOCKTIME, ATTACHMENT_UID, CERTIFICATION_AUTHORITY, DATA_STUBS_TXHASH_PJ, DATA_REVIEWER, COMPANY_NAME, TAG_HOLDER, CREATE_USER_UID, PRODUCTION_TYPE, DATA_STUBS_TXHASH, CERTIFICATION_LOGO_UID, REMARK, DELETE_TOKEN, REPORT_STUBS_TXHASH, TYPE, PRODUCT_NAME, COVER_UID, UID, QR_CODE_ATTACHMENT_ID, IS_DELETED, TENANT_UID, VERSION_NO, SYSTEM_BOUNDARY, EXT_ID, DELETE_USER_UID, PRODUCTION_PROCESS, RELEASE_DATE, CERTIFICATION_NUMBER, DATA_OPERATOR, UPDATE_TIME, TAG_NO, UPDATE_USER_UID, PRODUCTION_PLACE, GWP100, GWP100_UNIT, CONSULT_UNIT, ACCOUNTING_DATE_END, DATA_SOURCE, EFFECTIVE_DATE, ID, CREATE_TIME, TAG_STATUS]}, carbon_tag_wrapped={tableName=carbon_tag_wrapped, dataInfo=[BUSINESS_DATA]}}, sqlcita={host=172.23.166.117, port=32100, database=dasfaa, user=remote, password=520@111zz}})
+2025-09-10 15:06:47.274 [main] INFO  c.o.b.c.router.router.ChainManager - 正在加载 chainName: cita.yml 配置文件: cita.yml...
+2025-09-10 15:06:47.274 [main] INFO  c.o.b.c.router.router.ChainManager - 链的配置文件加载完成! 共加载 2 条链配置。
+2025-09-10 15:06:47.274 [main] INFO  c.o.b.c.router.router.PluginManager - 正在加载链的插件...
+2025-09-10 15:06:47.275 [main] INFO  c.o.b.c.router.router.PluginManager - 正在加载 SQLCITA 的插件...
+2025-09-10 15:06:47.276 [main] INFO  c.o.b.c.router.router.PluginManager - 正在加载 AuditServer 的插件...
+2025-09-10 15:06:47.276 [main] INFO  c.o.b.c.router.router.PluginManager - 链的插件加载完成！
+2025-09-10 15:06:47.276 [main] INFO  c.o.b.c.router.router.RouterManager - [RouterManager] 初始化完成
+2025-09-10 15:06:48.394 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8098"]
+2025-09-10 15:06:48.418 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8098 (http) with context path ''
+2025-09-10 15:06:48.432 [main] INFO  c.o.b.c.r.CrossChainRouterApplication - Started CrossChainRouterApplication in 4.369 seconds (JVM running for 5.741)
